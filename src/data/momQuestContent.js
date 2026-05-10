@@ -1,0 +1,93 @@
+export const momQuestContent = {
+  landing: {
+    eyebrow: "Mother's Day 2026",
+    title: "Happy Mother's Day, Maa.",
+    subtitle:
+      "A little hall of fame built from family stories, tiny jokes, and the kind of love only you create.",
+    ctaLabel: "Enter the Hall of Fame",
+    helperText:
+      "Music starts when you enter, and every round unlocks another family memory.",
+    backgroundImage: "/assets/landing_page photo.jpeg",
+  },
+  audio: {
+    src: "/assets/Tu Kitni Achhi Hai(KoshalWorld.Com).mp3",
+    label: "Tu Kitni Achhi Hai",
+    unavailableMessage: "The soundtrack could not be loaded on this device.",
+  },
+  roundA: {
+    title: "Round A - The Mystery Photo",
+    prompt: "Where was this picture taken?",
+    beforeImage: "/assets/Picture 1.jpeg",
+    afterImage: "/assets/Picture 1.jpeg",
+    caption: "Chicago - one beautiful stop in the family storybook.",
+    options: ["Chicago", "Hong Kong", "New York", "Thailand"],
+    answer: "Chicago",
+    successMessage: "Exactly right. Chicago it is.",
+    retryMessage: "Not that one. Take another guess, Maa.",
+    continueLabel: "Unlock the next memory",
+  },
+  roundB: {
+    title: "Round B - The Mom-ism Challenge",
+    prompt: "Finish your iconic dialogue:",
+    quoteLead: "tu toh baap ka chamcha hai, ek kaam kar tu",
+    choices: [
+      "potti dhole",
+      "chaatle",
+      "usi ke paas ja",
+      "mughse baat mat kar",
+    ],
+    acceptedAnswers: [
+      "potti dhole",
+      "chaatle",
+      "usi ke paas ja",
+      "mughse baat mat kar",
+    ],
+    successMessage: "Honestly, every one of these sounds correct in true Maa style.",
+    trophyTitle: "World's Best Mom",
+    continueLabel: "March to the final round",
+  },
+  roundC: {
+    title: "Round C - The Memory Timeline",
+    prompt: "Tap a year, then tap the matching photo to place it.",
+    submitLabel: "Check the timeline",
+    successMessage: "Perfect match. You placed every memory exactly where it belongs.",
+    retryMessage: "A few memories are in the wrong year. You can keep rearranging and try again.",
+    years: ["2014", "2015", "2019"],
+    photos: [
+      {
+        id: "photo-2014",
+        year: "2014",
+        label: "At KLCC",
+        image: "/assets/2014.jpeg",
+      },
+      {
+        id: "photo-2015",
+        year: "2015",
+        label: "After swimming lol",
+        image: "/assets/2015.jpeg",
+      },
+      {
+        id: "photo-2019",
+        year: "2019",
+        label: "Ye kya hai?",
+        image: "/assets/2019.jpeg",
+      },
+    ],
+    continueLabel: "Open the Hall of Fame finale",
+  },
+  finale: {
+    title: "100% Match!",
+    subtitle: "You are officially the heart of this family.",
+    prompt: "One more surprise is waiting. Tap the gift box when you're ready.",
+    giftLabel: "Open your gift",
+    restartLabel: "Play again",
+    memoriesLabel: "Start from the first round",
+    video: {
+      type: "youtube",
+      isReady: true,
+      embedUrl: "https://www.youtube.com/embed/MPP-KVgmb5k",
+      title: "A message from your kids",
+      fallback: "The final video could not be loaded right now.",
+    },
+  },
+};
